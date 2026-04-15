@@ -83,7 +83,7 @@ defmodule Canary.MixProject do
       {:mox, "~> 1.0", only: :test},
       {:req_crawl, "~> 0.2.0"},
       {:saxy, "~> 1.5"},
-      {:hammer, "~> 6.0"},
+      {:hammer, "~> 7.0"},
       {:live_svelte, "~> 0.13.3"},
       {:stripity_stripe, "~> 3.2"},
       {:oapi_github, "~> 0.3.3"},
