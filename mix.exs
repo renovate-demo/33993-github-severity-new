@@ -50,7 +50,7 @@ defmodule Canary.MixProject do
       {:phoenix_live_reload, "~> 1.2", only: :dev},
       {:phoenix_live_view, "~> 1.0.0-rc.7", override: true},
       {:floki, ">= 0.30.0"},
-      {:html5ever, "~> 0.16.0"},
+      {:html5ever, "~> 0.17.0"},
       {:tailwind, "~> 0.2", runtime: Mix.env() == :dev},
       {:heroicons,
        github: "tailwindlabs/heroicons",
