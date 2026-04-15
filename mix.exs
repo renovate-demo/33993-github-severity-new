@@ -99,7 +99,7 @@ defmodule Canary.MixProject do
       {:ex_json_schema, "~> 0.10"},
       {:yaml_elixir, "~> 2.11"},
       {:sentry, "~> 10.7.0"},
-      {:hackney, "~> 1.8"},
+      {:hackney, "~> 3.0"},
       {:opentelemetry_exporter, "~> 1.7"},
       {:opentelemetry, "1.4.0"},
       {:opentelemetry_api, "1.3.1"},
