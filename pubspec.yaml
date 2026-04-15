@@ -42,7 +42,7 @@ dependencies:
   sec: ^1.1.0
   pointycastle: ^3.7.3
   nanodart: ^2.0.0
-  webcrypto: ^0.5.3
+  webcrypto: ^0.6.0
   crypto_keys: ^0.3.0+1
   crypton: ^2.2.1
   asn1lib: ^1.5.0
