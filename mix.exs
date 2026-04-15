@@ -68,7 +68,7 @@ defmodule Canary.MixProject do
       {:dns_cluster, "~> 0.1.1"},
       {:bandit, "~> 1.5"},
       {:oban, "~> 2.17"},
-      {:rustler, "~> 0.34.0"},
+      {:rustler, "~> 0.37.0"},
       {:nostrum, "~> 0.8.0", runtime: false},
       {:gun, "~> 2.0"},
       {:ash, "~> 3.4"},
