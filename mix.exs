@@ -84,7 +84,7 @@ defmodule Canary.MixProject do
       {:req_crawl, "~> 0.2.0"},
       {:saxy, "~> 1.5"},
       {:hammer, "~> 6.0"},
-      {:live_svelte, "~> 0.13.3"},
+      {:live_svelte, "~> 0.17.0"},
       {:stripity_stripe, "~> 3.2"},
       {:oapi_github, "~> 0.3.3"},
       {:httpoison, "~> 2.2"},
