@@ -69,7 +69,7 @@ defmodule Canary.MixProject do
       {:bandit, "~> 1.5"},
       {:oban, "~> 2.17"},
       {:rustler, "~> 0.34.0"},
-      {:nostrum, "~> 0.8.0", runtime: false},
+      {:nostrum, "~> 0.10.0", runtime: false},
       {:gun, "~> 2.0"},
       {:ash, "~> 3.4"},
       {:ash_phoenix, "== 2.1.4"},
