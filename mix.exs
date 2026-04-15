@@ -96,7 +96,7 @@ defmodule Canary.MixProject do
       {:ash_cloak, "~> 0.1.2"},
       {:primer_live, "~> 0.8"},
       {:hop, "~> 0.1"},
-      {:ex_json_schema, "~> 0.10"},
+      {:ex_json_schema, "~> 0.11"},
       {:yaml_elixir, "~> 2.11"},
       {:sentry, "~> 10.7.0"},
       {:hackney, "~> 1.8"},
