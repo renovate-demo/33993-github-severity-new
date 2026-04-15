@@ -79,7 +79,7 @@ defmodule Canary.MixProject do
       {:open_api_spex, "~> 3.21"},
       {:picosat_elixir, "~> 0.2.3"},
       {:req, "~> 0.5.0"},
-      {:retry, "~> 0.18"},
+      {:retry, "~> 0.19"},
       {:mox, "~> 1.0", only: :test},
       {:req_crawl, "~> 0.2.0"},
       {:saxy, "~> 1.5"},
