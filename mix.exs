@@ -93,7 +93,7 @@ defmodule Canary.MixProject do
       {:bumblebee, "~> 0.5.3"},
       {:absinthe_client, "~> 0.1.0"},
       {:cloak, "~> 1.1"},
-      {:ash_cloak, "~> 0.1.2"},
+      {:ash_cloak, "~> 0.2.0"},
       {:primer_live, "~> 0.8"},
       {:hop, "~> 0.1"},
       {:ex_json_schema, "~> 0.10"},
